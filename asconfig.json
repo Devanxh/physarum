@@ -1,0 +1,11 @@
+{
+  "targets": {
+    "release": {
+      "outFile": "public/physarum.wasm",
+      "optimizeLevel": 3,
+      "shrinkLevel": 1,
+      "noAssert": true
+    }
+  },
+  "entries": ["assembly/index.ts"]
+}

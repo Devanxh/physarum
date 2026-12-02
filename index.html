@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Physarum · WASM + WebGPU</title>
+    <link rel="icon" href="data:," />
+    <style>
+      html, body { margin: 0; height: 100%; background: #000; overflow: hidden; }
+      canvas { position: fixed; inset: 0; width: 100vw; height: 100vh; display: block; }
+      #hud {
+        position: fixed; left: 12px; bottom: 10px; z-index: 5;
+        font: 12px/1.5 ui-monospace, SFMono-Regular, Menlo, monospace;
+        color: rgba(255,255,255,.6); pointer-events: none; white-space: pre;
+        text-shadow: 0 1px 2px #000;
+      }
+      #error {
+        position: fixed; inset: 0; display: none; place-items: center; text-align: center;
+        padding: 2rem; color: #fff; font: 16px/1.5 system-ui, sans-serif; background: #111;
+      }
+    </style>
+  </head>
+  <body>
+    <canvas id="canvas"></canvas>
+    <div id="hud"></div>
+    <div id="error"></div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
